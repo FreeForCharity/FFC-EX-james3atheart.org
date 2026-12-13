@@ -194,61 +194,43 @@ export type SiteConfig = {
 }
 
 export const siteConfig: SiteConfig = {
-  name: 'Free For Charity',
-  tagline: 'Reduce Costs, Increase Impact',
+  name: 'James III At Heart Foundation',
+  tagline: 'Nonprofit Organization',
   mission:
-    'Free For Charity connects students, professionals, and businesses with nonprofits to reduce costs and increase revenues.',
+    'James III At Heart Foundation is a community-based nonprofit supporting children, young adults, and families experiencing grief, trauma, and challenging circumstances through mentoring, grief support, meal assistance, job readiness training, and community resources.',
   // Empty = the footer's Donate / Volunteer links email contactEmail instead.
-  donationUrl: '',
+  donationUrl:
+    'https://www.zeffy.com/en-US/donation-form/give-with-heart-james-iii-at-heart-foundation',
   volunteerUrl: '',
   description:
-    'Free For Charity connects students, professionals, and businesses with nonprofits to reduce costs and increase revenues—putting more resources back into their missions.',
+    'James III At Heart Foundation is a community-based nonprofit supporting children, young adults, and families experiencing grief, trauma, and challenging circumstances through mentoring, grief support, meal assistance, job readiness training, and community resources.',
   shortDescription:
-    'Connecting students, professionals, and businesses with nonprofits to reduce costs and increase revenues.',
+    'James III At Heart Foundation is a community-based nonprofit supporting children, young adults, and families experiencing grief, trauma, and challenging circumstances through mentoring, grief support, meal assistance, job readiness training, and community resources.',
   url: 'https://ffcworkingsite1.org',
-  twitterHandle: '@freeforcharity',
-  contactEmail: 'clarkemoyer@freeforcharity.org',
-  keywords: [
-    'nonprofit',
-    'charity',
-    'volunteer',
-    'donate',
-    'free hosting',
-    'domains',
-    'Microsoft 365',
-  ],
+  twitterHandle: '',
+  contactEmail: 'james3atheart@yahoo.com',
+  keywords: ['nonprofit', 'charity', 'donate', 'volunteer', 'James III At Heart Foundation'],
   themeColor: '#ffffff',
   vulnerabilityDisclosurePath: '/vulnerability-disclosure-policy',
   social: [
-    { label: 'Facebook', href: 'https://www.facebook.com/freeforcharity' },
-    { label: 'X (Twitter)', href: 'https://x.com/freeforcharity1' },
-    { label: 'LinkedIn', href: 'https://www.linkedin.com/company/freeforcharity/' },
-    // Repo name uses underscores — the hyphenated variant 404s.
-    { label: 'GitHub', href: 'https://github.com/FreeForCharity/FFC-IN-Footer_Only_Template' },
+    { label: 'Facebook', href: 'https://www.facebook.com/james3atheart/' },
+    { label: 'LinkedIn', href: 'https://www.linkedin.com/company/james-iii-at-heart-foundation/' },
+    { label: 'Instagram', href: 'https://www.instagram.com/james3_atheart/' },
   ],
-  ein: '46-2471893',
-  phone: { display: '(520) 222-8104', tel: '5202228104' },
+  ein: '84-2850436',
+  phone: { display: '504-756-3944', tel: '5047563944' },
   addresses: [
     {
       label: 'Main Address',
-      lines: ['4030 Wake Forrest Road', 'Suite 349 Raleigh North', 'Carolina 27609'],
-      mapUrl:
-        'https://www.google.com/maps/search/?api=1&query=4030+Wake+Forrest+Road+Suite+349+Raleigh+NC+27609',
-    },
-    {
-      label: 'PA Office Address',
-      lines: ['301 Science Park Road Suite', '119 State College PA 16803'],
-      mapUrl:
-        'https://www.google.com/maps/place/Free+For+Charity/@40.7768455,-77.8963305,17z/data=!3m1!4b1!4m6!3m5!1s0x89cea944b44a2e01:0x6fc2d6bf09e00a0f!8m2!3d40.7768415!4d-77.8937556!16s%2Fg%2F11vzvbl2d7?entry=ttu&g_ep=EgoyMDI1MTEyMy4xIKXMDSoASAFQAw%3D%3D',
+      lines: ['New Orleans, Louisiana'],
+      mapUrl: 'https://www.google.com/maps/search/?api=1&query=New%20Orleans%2C%20Louisiana',
     },
   ],
   taxStatusLabel: 'a US 501c3 Non Profit',
   guidestar: {
-    sealUrl: 'https://widgets.guidestar.org/prod/v1/pdp/transparency-seal/9326392/svg',
-    profileUrl:
-      'https://app.candid.org/profile/9326392/free-for-charity-46-2471893/?pkId=7232730a-03b5-467f-a82c-443dcd2122ed',
-    directProfileUrl:
-      'https://app.candid.org/profile/9326392/free-for-charity/?pkId=7232730a-03b5-467f-a82c-443dcd2122ed&isActive=true',
+    sealUrl: '',
+    profileUrl: 'https://www.guidestar.org/profile/84-2850436',
+    directProfileUrl: 'https://www.guidestar.org/profile/84-2850436',
   },
   supportedBy: {
     name: 'Free For Charity',
@@ -258,6 +240,10 @@ export const siteConfig: SiteConfig = {
   // parentOrg is intentionally unset: this template is for standalone
   // charities by default. Set it only for a genuine "a project of"
   // fiscal-sponsorship relationship.
+
+  // Footer-standard fields still awaiting the charity; each renders a visible
+  // 'awaiting information' placeholder until it is filled in.
+  pending: ['volunteerUrl', 'team'],
 }
 
 function configuredBasePath(): string {

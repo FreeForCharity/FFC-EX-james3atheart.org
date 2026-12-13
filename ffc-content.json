@@ -1,0 +1,31 @@
+{
+  "domain": "james3atheart.org",
+  "charityName": "James III At Heart Foundation",
+  "websiteSituation": "",
+  "currentWebsiteUrl": "https://james3atheart.netlify.app/",
+  "domainRegistrar": "",
+  "requesterGitHubUsername": "JamesIIIAtHeart",
+  "technicalPocGitHubUsername": "JamesIIIAtHeart",
+  "cloudflareZoneControlled": false,
+  "footer": {
+    "email": "james3atheart@yahoo.com",
+    "phone": "504-756-3944",
+    "address": "New Orleans, Louisiana",
+    "ein": "84-2850436",
+    "irsStatus": "501(c)(3) (approved)",
+    "guideStarProfileUrl": "https://www.guidestar.org/profile/84-2850436",
+    "guideStarDirectProfileUrl": "https://www.guidestar.org/profile/84-2850436",
+    "socialLinks": [
+      "facebook: https://www.facebook.com/james3atheart/",
+      "linkedin: https://www.linkedin.com/company/james-iii-at-heart-foundation/",
+      "instagram: https://www.instagram.com/james3_atheart/"
+    ],
+    "mission": "James III At Heart Foundation is a community-based nonprofit supporting children, young adults, and families experiencing grief, trauma, and challenging circumstances through mentoring, grief support, meal assistance, job readiness training, and community resources.",
+    "donationUrl": "https://www.zeffy.com/en-US/donation-form/give-with-heart-james-iii-at-heart-foundation",
+    "volunteerUrl": ""
+  },
+  "leadership": [],
+  "generatedUtc": "2026-12-13T00:52:32.1787628Z",
+  "pendingFields": ["volunteerUrl", "team"],
+  "pendingRendered": true
+}
