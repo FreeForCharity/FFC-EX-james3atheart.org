@@ -195,7 +195,7 @@ export type SiteConfig = {
 
 export const siteConfig: SiteConfig = {
   name: 'James III At Heart Foundation',
-  tagline: 'Nonprofit Organization',
+  tagline: 'One Heart. One Family. One Community at a Time.',
   mission:
     'James III At Heart Foundation is a community-based nonprofit supporting children, young adults, and families experiencing grief, trauma, and challenging circumstances through mentoring, grief support, meal assistance, job readiness training, and community resources.',
   // Empty = the footer's Donate / Volunteer links email contactEmail instead.
@@ -203,14 +203,14 @@ export const siteConfig: SiteConfig = {
     'https://www.zeffy.com/en-US/donation-form/give-with-heart-james-iii-at-heart-foundation',
   volunteerUrl: '',
   description:
-    'James III At Heart Foundation is a community-based nonprofit supporting children, young adults, and families experiencing grief, trauma, and challenging circumstances through mentoring, grief support, meal assistance, job readiness training, and community resources.',
+    'James III At Heart Foundation is a New Orleans-based 501(c)(3) nonprofit providing grief support, mentoring, meal assistance, job readiness training, and community resources to children, young adults, and families experiencing loss, trauma, and challenging circumstances.',
   shortDescription:
-    'James III At Heart Foundation is a community-based nonprofit supporting children, young adults, and families experiencing grief, trauma, and challenging circumstances through mentoring, grief support, meal assistance, job readiness training, and community resources.',
+    'Supporting children and families through grief support, mentoring, meals, and community outreach. One Heart. One Family. One Community at a Time.',
   url: 'https://ffcworkingsite1.org',
   twitterHandle: '',
   contactEmail: 'james3atheart@yahoo.com',
-  keywords: ['nonprofit', 'charity', 'donate', 'volunteer', 'James III At Heart Foundation'],
-  themeColor: '#ffffff',
+  keywords: ['nonprofit', 'James III At Heart Foundation', 'Grief Support & Family Healing'],
+  themeColor: '#7843A8',
   vulnerabilityDisclosurePath: '/vulnerability-disclosure-policy',
   social: [
     { label: 'Facebook', href: 'https://www.facebook.com/james3atheart/' },
@@ -243,7 +243,7 @@ export const siteConfig: SiteConfig = {
 
   // Footer-standard fields still awaiting the charity; each renders a visible
   // 'awaiting information' placeholder until it is filled in.
-  pending: ['volunteerUrl', 'team'],
+  pending: ['volunteerUrl'],
 }
 
 function configuredBasePath(): string {
